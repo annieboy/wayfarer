@@ -1,0 +1,33 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0D0D0D;
+  font-family: 'DM Sans', sans-serif;
+}
+
+input::placeholder {
+  color: rgba(245, 240, 232, 0.25);
+}
+
+input:focus {
+  outline: none;
+  border-color: rgba(0, 201, 167, 0.5) !important;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 1; }
+}
